@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yi-Lei Li (Lego) — Backend / Full-Stack Software Engineer (Java, Spring Boot, TypeScript, React)</title>
-<meta name="description" content="Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 22,000+ job listings a run.">
+<meta name="description" content="Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 20,000+ job listings a run.">
 <link rel="canonical" href="https://legoli.dev/">
 <meta name="theme-color" content="#FBF6EE">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://legoli.dev/">
 <meta property="og:title" content="Yi-Lei Li (Lego) — backend and full-stack software engineer">
-<meta property="og:description" content="Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 22,000+ job listings a run.">
+<meta property="og:description" content="Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 20,000+ job listings a run.">
 <meta property="og:image" content="https://legoli.dev/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Yi-Lei Li, backend and full-stack software engineer, with Lego the corgi typing at a desk">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Yi-Lei Li (Lego) — backend and full-stack software engineer">
-<meta name="twitter:description" content="Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 22,000+ job listings a run.">
+<meta name="twitter:description" content="Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 20,000+ job listings a run.">
 <meta name="twitter:image" content="https://legoli.dev/og.png?v=2">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -698,7 +698,7 @@ main:focus { outline: none; }
       <div class="hero__copy">
         <p class="eyebrow">M.S. Computer Science · University of Delaware · May 2026</p>
         <h1 id="hero-title">Yi-Lei Li <span class="h1__aka">(Lego)</span>, software engineer</h1>
-        <p class="lead">Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 22,000+ job listings a run. Looking for software roles in New York City and New Jersey; open to relocating.</p>
+        <p class="lead">Backend and full-stack engineer. I built a React and TypeScript app with its own offline sync engine, a Spring Boot banking service with atomic, idempotent transfers, and a pipeline that collects 20,000+ job listings a run. Looking for software roles in New York City and New Jersey; open to relocating.</p>
         <p class="hero__mascot">Everyone calls me Lego, so the corgi is my namesake. <strong>He reviews my pull requests.</strong></p>
         <div class="actions">
           <a class="btn btn--primary" href="mailto:ray1998514@gmail.com">Email me</a>
@@ -717,7 +717,7 @@ main:focus { outline: none; }
       <div class="floor" aria-hidden="true"></div>
 
       <ul class="proof" aria-label="At a glance">
-        <li><b>950+</b> automated tests across three projects</li>
+        <li><b>1,200+</b> automated tests across three projects</li>
         <li><b>2</b> apps live online</li>
         <li><b>1</b> open-source npm package</li>
       </ul>
@@ -740,7 +740,7 @@ main:focus { outline: none; }
             <p>An interview-prep app that works offline and syncs across devices: 213 problems on an FSRS review schedule, timed mock interviews, and spoken explanations scored by Claude. Local writes queue in an outbox; the server applies them last-write-wins and versions each change under a per-user lock, so a device that syncs later never skips one.</p>
             <dl class="facts">
               <div><dt>Stack</dt><dd>React, TypeScript, Hono, PostgreSQL, Docker</dd></div>
-              <div><dt>Tests</dt><dd>428 unit/API and 125 end-to-end; CI also tests the built Docker container</dd></div>
+              <div><dt>Tests</dt><dd>490+ unit/API and 150+ end-to-end; CI also tests the built Docker container</dd></div>
               <div><dt>Login</dt><dd>scrypt-hashed passwords, hashed session tokens, CSRF checks, rate limits</dd></div>
               <div><dt>Hosting</dt><dd>Render; the first load may take up to a minute</dd></div>
             </dl>
@@ -785,7 +785,7 @@ main:focus { outline: none; }
             <dl class="facts">
               <div><dt>Stack</dt><dd>Java 21, Spring Boot 3, JPA, PostgreSQL</dd></div>
               <div><dt>Locking</dt><dd>Row locks taken in account-id order, so opposite transfers cannot deadlock</dd></div>
-              <div><dt>Tests</dt><dd>48 in CI; on real PostgreSQL, 100 simultaneous transfers and 8 same-key retries create or lose no money</dd></div>
+              <div><dt>Tests</dt><dd>48 in CI; on real PostgreSQL, 100 transfers on 8 threads and 8 same-key requests create or lose no money</dd></div>
             </dl>
             <a class="link" href="https://github.com/Lego514/banking-transactions-api" aria-label="Read the source of Banking Transactions API" target="_blank" rel="noopener">Read the source<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
           </div>
@@ -797,17 +797,17 @@ main:focus { outline: none; }
         <article class="project project--flip" aria-labelledby="monitor-title">
           <div class="project__text">
             <h3 id="monitor-title">Job-Listing Aggregation Pipeline</h3>
-            <p>A scheduled TypeScript job collects 22,000+ listings a run from 116 sources, cleans them into one format, drops the ones it has seen and sends new matches on. Each source fails on its own, and a re-run never sends anything twice.</p>
+            <p>A scheduled TypeScript job collects 20,000+ listings a run from 137 configured sources, cleans them into one format, drops the ones it has seen and sends new matches on. Each source fails on its own, and a re-run never sends anything twice.</p>
             <dl class="facts">
-              <div><dt>Sources</dt><dd>11 adapters (Workday, Greenhouse, Lever, Ashby and more) behind one normalizer</dd></div>
-              <div><dt>Tests</dt><dd>350 in Vitest</dd></div>
+              <div><dt>Sources</dt><dd>17 adapters (Workday, Greenhouse, Lever, Ashby and more) behind one normalizer</dd></div>
+              <div><dt>Tests</dt><dd>540+ in Vitest, plus config checks for every source</dd></div>
               <div><dt>Screening</dt><dd>Claude API; on an API error, results are held back instead of sent unscreened</dd></div>
             </dl>
             <a class="link" href="https://github.com/Lego514/job-opening-monitor" aria-label="Read the source of the job-listing pipeline" target="_blank" rel="noopener">Read the source<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
           </div>
           <div class="project__media project__media--flow">
             <svg class="flow" viewBox="0 0 420 352" role="img" aria-labelledby="flow-title">
-              <title id="flow-title">116 sources, over 22,000 listings a run, feed one dedupe step, which sends new matches to Telegram and email and picks five a day to apply to.</title>
+              <title id="flow-title">137 configured sources, over 20,000 listings a run, feed one dedupe step, which sends new matches to Telegram and email and picks five a day to apply to.</title>
               <defs>
                 <marker id="flow-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
                   <path d="M1 1 9 5 1 9" fill="none" stroke="#6B5D52" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -820,8 +820,8 @@ main:focus { outline: none; }
                 <path d="M210 194 C210 228 350 222 350 258"/>
               </g>
               <rect class="flow__box" x="50" y="8" width="320" height="74" rx="16"/>
-              <text class="flow__label" x="210" y="40" text-anchor="middle">116 sources</text>
-              <text class="flow__meta" x="210" y="65" text-anchor="middle">22,000+ listings a run</text>
+              <text class="flow__label" x="210" y="40" text-anchor="middle">137 sources</text>
+              <text class="flow__meta" x="210" y="65" text-anchor="middle">20,000+ listings a run</text>
               <rect class="flow__box flow__box--core" x="110" y="128" width="200" height="66" rx="16"/>
               <text class="flow__label flow__label--core" x="210" y="157" text-anchor="middle">Dedupe</text>
               <text class="flow__meta flow__meta--core" x="210" y="179" text-anchor="middle">drops ones seen before</text>

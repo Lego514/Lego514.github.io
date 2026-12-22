@@ -62,7 +62,7 @@ links show as a list instead of a menu, and nothing waits on a script to appear.
 ## Updating the content
 
 - Facts and numbers come from each project's README and the software résumé (for example
-  116 sources and 350 tests for the pipeline, 48 for the banking API, 428 + 125 for LeetCode
+  137 sources and 540+ tests for the pipeline, 48 for the banking API, 490+ and 150+ for LeetCode
   Coach). When one of them changes, change all three places.
 - The QuantLab chart is a real walk-forward out-of-sample equity curve from
   [QuantLab](https://github.com/Lego514/quantlab), drawn as an inline SVG path; its axis labels
